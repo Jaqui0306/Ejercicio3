@@ -21,8 +21,8 @@ En esta actividad se creó una página web de contacto usando HTML y CSS. La pá
 ---
 
 ## 🔗 Enlace al proyecto
-Repositorio en GitHub:  
-Deploy: 
+Repositorio en GitHub: https://github.com/Jaqui0306/Ejercicio3
+Deploy: https://jaqui0306.github.io/Ejercicio3/
 ---
 
 ## 📝 Reflexión
